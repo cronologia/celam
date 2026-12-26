@@ -3,7 +3,7 @@
     "targetLang": "es",
     "generatedBy": "LLM translation (Claude); English is authoritative (core#9). Attributed characterizations keep their hedges; quotations from the 2022 statutes give the original Spanish.",
     "keying": "exact English source string from data/chronology.json",
-    "coverage": "114/114"
+    "coverage": "115/115"
   },
   "strings": {
     "1955 — requested by the I General Conference in Rio de Janeiro (25 July – 4 August, convoked by Pius XII). A letter of 24 September told the bishops that the pope had accepted the request; the founding documents followed on 2 November 1955.": "1955 — solicitado por la I Conferencia General en Río de Janeiro (25 de julio – 4 de agosto, convocada por Pío XII). Una carta del 24 de septiembre comunicó a los obispos que el papa había acogido la petición; los documentos fundacionales siguieron el 2 de noviembre de 1955.",
@@ -120,6 +120,7 @@
     "What it is": "Qué es",
     "Work-in-progress dataset compiled from public sources. Dates not yet checked against a primary document (such as the 1955 founding act) are flagged with a ? mark, and where sources disagree (such as early presidency terms) the disagreement is recorded; characterizations of CELAM's authority are attributed to its statutes; interpretation disputes are cross-referenced to the tl project rather than argued here. Corrections against primary sources are welcome.": "Dataset en elaboración, compilado de fuentes públicas. Las fechas aún no cotejadas con un documento primario (como el acta fundacional de 1955) llevan una marca ?, y donde las fuentes discrepan (como en los primeros períodos presidenciales) el desacuerdo queda registrado; las caracterizaciones de la autoridad del CELAM se atribuyen a sus estatutos; las disputas de interpretación se remiten al proyecto tl en lugar de discutirse aquí. Las correcciones contra fuentes primarias son bienvenidas.",
     "b. 1973": "n. 1973",
-    "primary institutional record": "registro institucional primario"
+    "primary institutional record": "registro institucional primario",
+    "b. 1960": "n. 1960"
   }
 }

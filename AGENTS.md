@@ -38,6 +38,7 @@ docs/                    COMPILED OUTPUT, served by GitHub Pages (committed)
 
 Beyond the family's five core rules: keep the institutional/theological
 boundary (interpretation disputes belong to tl); record date disagreements
-(1955 approval, early presidencies) instead of resolving them; prefer
-gcatholic + Vatican News over DHIAL for officer lists (DHIAL is defective);
-characterize CELAM's authority only in its statutes' own words.
+(early presidencies) instead of resolving them; for officer lists compare
+gcatholic, Vatican News, DHIAL (to 2003) and CELAM's own bulletins, and record
+where they differ; characterize CELAM's authority only in its statutes' own
+words, quoted from the text (`celam-estatutos-2022`).

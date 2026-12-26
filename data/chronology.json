@@ -6,21 +6,21 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/celam/",
-    "lastUpdated": "2026-07-19",
-    "dataQualityNote": "Work-in-progress dataset compiled from public sources. Institutional dates that sources dispute (early presidency terms, the 1955 approval sequence) are flagged with a ? mark and the disagreement recorded; characterizations of CELAM's authority are attributed to its statutes; interpretation disputes are cross-referenced to the tl project rather than argued here. Corrections against primary sources are welcome."
+    "lastUpdated": "2026-12-26",
+    "dataQualityNote": "Work-in-progress dataset compiled from public sources. Dates not yet checked against a primary document (such as the 1955 founding act) are flagged with a ? mark, and where sources disagree (such as early presidency terms) the disagreement is recorded; characterizations of CELAM's authority are attributed to its statutes; interpretation disputes are cross-referenced to the tl project rather than argued here. Corrections against primary sources are welcome."
   },
   "facts": [
     {
       "label": "What it is",
-      "value": "The council coordinating the 22 national bishops' conferences of Latin America and the Caribbean — per its statutes an organ of 'contact, communion and service' among conferences: coordinative, not a magisterial body.",
+      "value": "The council coordinating the 22 national bishops' conferences of Latin America and the Caribbean. Article 1 of its 2022 statutes calls it an 'episcopal body at the service of the communion of the Episcopal Conferences'; article 3 has it work 'respecting the authority of each Bishop and Conference'.",
       "sources": [
-        "wikipedia-en",
-        "dhial"
+        "celam-estatutos-2022",
+        "consolata-estatutos"
       ]
     },
     {
       "label": "Founded",
-      "value": "1955 — petitioned by the I General Conference in Rio de Janeiro (25 July – 4 August, convoked by Pius XII) and approved by the pope that autumn, formally on 2 November 1955; sources differ on the exact approval sequence.",
+      "value": "1955 — requested by the I General Conference in Rio de Janeiro (25 July – 4 August, convoked by Pius XII). A letter of 24 September told the bishops that the pope had accepted the request; the founding documents followed on 2 November 1955.",
       "verified": false,
       "sources": [
         "wikipedia-en",
@@ -41,14 +41,15 @@
       "value": "Rio de Janeiro 1955, Medellín 1968, Puebla 1979, Santo Domingo 1992, Aparecida 2007 — rare, papally convoked events, distinct from CELAM's own periodic General Assemblies (the 40th was held in 2025).",
       "sources": [
         "wikipedia-en",
-        "celam-presidencia"
+        "iglesia-pe-40"
       ]
     },
     {
       "label": "Current leadership",
       "value": "President Cardinal Jaime Spengler OFM (Porto Alegre), elected 2023 for 2023–2027; secretary general Lizardo Estrada Herrera OSA.",
       "sources": [
-        "vaticannews-2023"
+        "vaticannews-2023",
+        "celam-presidencia"
       ]
     },
     {
@@ -78,7 +79,7 @@
       "dateVerified": false,
       "place": "Rome",
       "title": "Pius XII approves CELAM",
-      "text": "The pope approves the creation of the Consejo Episcopal Latinoamericano; one source records a 24 September approval with the formal founding document on 2 November — the sequence is recorded, not resolved.",
+      "text": "Two steps, per DHIAL: on 24 September Cardinal Adeodato Piazza writes to the bishops that the pope has accepted their request and approved the plan in outline; the documents that formally constitute the Consejo Episcopal Latinoamericano are signed on 2 November.",
       "sources": [
         "wikipedia-en",
         "encyclopedia-celam",
@@ -91,7 +92,7 @@
       "dateVerified": false,
       "place": "Bogotá, Colombia",
       "title": "Secretariat in Bogotá; first Assembly",
-      "text": "Bogotá is designated as seat (Rome having been considered and rejected, per DHIAL); the first ordinary General Assembly elects Cardinal Jaime de Barros Câmara (Rio) first president.",
+      "text": "Bogotá becomes the seat. Per DHIAL, the Rio conference had voted 32 for Rome and 30 for Bogotá, but Pius XII held that the secretariat belonged in Latin America, and a new consultation chose Bogotá. The first ordinary General Assembly elects Cardinal Jaime de Barros Câmara (Rio) first president.",
       "sources": [
         "dhial"
       ]
@@ -119,13 +120,15 @@
       ]
     },
     {
-      "year": 1965,
-      "date": "1965",
-      "dateVerified": false,
-      "place": "Bogotá, Colombia",
-      "title": "Expansion to nine departments",
-      "text": "CELAM grows from two sub-departments to nine specialized departments (education, liturgy, seminaries, social action…).",
+      "year": 1963,
+      "date": "1963-11",
+      "dateVerified": true,
+      "place": "Rome",
+      "title": "Ten specialized departments agreed",
+      "text": "The VII Ordinary Assembly, meeting in Rome during the Council, agrees to reorganize CELAM's five sub-secretariats into ten specialized departments (education, liturgy, seminaries, social action…). They take shape over 1964–1965; English Wikipedia counts nine by 1965.",
       "sources": [
+        "celam-boletin-85-1966",
+        "celam-50-anos",
         "wikipedia-en"
       ]
     },
@@ -154,12 +157,13 @@
     },
     {
       "year": 1972,
-      "date": "1972-11-15/23",
+      "date": "1972-11-15/22",
       "dateVerified": true,
       "place": "Sucre, Bolivia",
       "title": "The Sucre Assembly",
-      "text": "The XIV Ordinary Assembly restructures the departments, self-defines CELAM as an 'organism of communion and service', and elects Alfonso López Trujillo secretary general (to 1979) — widely read by scholars as an institutional turning point; that reading is attributed.",
+      "text": "The XIV Ordinary Assembly elects Eduardo Pironio president, with Aloísio Lorscheider as first vice-president, on 19 November, and Alfonso López Trujillo secretary general (to 1979) on 21 November. It restructures the departments and self-defines CELAM as an 'organism of communion and service' — widely read by scholars as an institutional turning point; that reading is attributed. CELAM's bulletin gives the closing day as 22 November in most places and 23 in one.",
       "sources": [
+        "celam-boletin-sucre-1972",
         "scielo-celam"
       ]
     },
@@ -205,7 +209,8 @@
       "text": "Opened by Benedict XVI; the Aparecida Document — its redaction committee chaired by Cardinal Jorge Mario Bergoglio — becomes the reference text for 'missionary discipleship'.",
       "sources": [
         "vatican-aparecida",
-        "aparecida-doc"
+        "aparecida-doc",
+        "civilta-aparecida"
       ]
     },
     {
@@ -227,7 +232,8 @@
       "title": "The renovation begins",
       "text": "The 37th Ordinary General Assembly launches the process of 'renovación y reestructuración' and elects Miguel Cabrejos Vidarte president (2019–2023).",
       "sources": [
-        "celam-renovacion"
+        "celam-renovacion",
+        "crux-cabrejos-2019"
       ]
     },
     {
@@ -247,8 +253,10 @@
       "dateVerified": true,
       "place": "Mexico City, Mexico",
       "title": "Extraordinary Assembly",
-      "text": "Approves the administrative-financial structure and new statutes, submitted to the Holy See.",
+      "text": "Approves the administrative-financial structure and new statutes, submitted to the Holy See. CELAM's renewal page dates the assembly 19–22 July; the statutes themselves say 20–21 July.",
       "sources": [
+        "celam-renovacion",
+        "celam-estatutos-2022",
         "wikipedia-es"
       ]
     },
@@ -258,19 +266,22 @@
       "dateVerified": true,
       "place": "Mexico City, Mexico (hybrid)",
       "title": "First Ecclesial Assembly",
-      "text": "Bishops, priests, religious and laity meet together for the first such assembly in the region, convoked by CELAM with Francis's encouragement.",
+      "text": "Bishops, priests, religious and laity meet, mainly online, for the first such assembly in the region, convoked by CELAM with a message from Francis. Vatican News counts 200 bishops, 400 priests and religious and 400 lay people.",
       "sources": [
+        "vaticannews-asamblea-closing",
+        "francis-asamblea-eclesial",
         "vaticannews-asamblea"
       ]
     },
     {
       "year": 2022,
-      "date": "2022-10",
+      "date": "2022-10-01",
       "dateVerified": true,
       "place": "Rome",
       "title": "Francis approves the new statutes",
-      "text": "The restructuring is canonically sealed.",
+      "text": "Francis approves the statutes on 1 October. The Dicastery for Bishops recognizes them by decree on 3 October, for three years, and they take effect on 1 November.",
       "sources": [
+        "celam-estatutos-2022",
         "consolata-estatutos"
       ]
     },
@@ -309,11 +320,11 @@
     },
     {
       "year": 2025,
-      "date": "2025-09-16",
-      "dateVerified": false,
+      "date": "2025-09-15",
+      "dateVerified": true,
       "place": "Rome",
       "title": "Leo XIV encourages the synodal path",
-      "text": "The pope receives CELAM bishops, encouraging the continuation of the region's synodal process.",
+      "text": "The pope receives the CELAM presidency in private audience; per Lizardo Estrada, he encourages the bishops to keep working together and to promote synodality.",
       "sources": [
         "vidanueva-leo"
       ]
@@ -341,10 +352,11 @@
     },
     {
       "name": "Jaime de Barros Câmara",
-      "role": "Cardinal-archbishop of Rio de Janeiro; first president (1956 – c. 1958/59, per DHIAL).",
+      "role": "Cardinal-archbishop of Rio de Janeiro; first president, from 1956 until the III Assembly (Rome, November 1958) elected Miguel Darío Miranda. DHIAL gives the term as 1956–1959.",
       "dates": "1894–1971",
       "country": "Brazil",
       "sources": [
+        "celam-boletin-21-1959",
         "dhial"
       ]
     },
@@ -359,11 +371,13 @@
     },
     {
       "name": "Eduardo Pironio",
-      "role": "Secretary general 1968–1972 (the Medellín secretariat) and president 1972–1975, then called to the Roman Curia; beatified in 2023.",
+      "role": "Secretary general 1968–1972 (the Medellín secretariat) and president from November 1972 — until 1975 per GCatholic, 1974 per DHIAL — then called to the Roman Curia; beatified in 2023.",
       "dates": "1920–1998",
       "country": "Argentina",
       "sources": [
-        "dhial"
+        "dhial",
+        "gcatholic",
+        "celam-boletin-sucre-1972"
       ]
     },
     {
@@ -377,21 +391,23 @@
     },
     {
       "name": "Alfonso López Trujillo",
-      "role": "Secretary general 1972–1979 (elected at Sucre) and president 1979–1983 — the pivotal figure of CELAM's reorientation; the interpretation of that reorientation is disputed and documented in the tl project.",
+      "role": "Secretary general 1972–1979 (elected at Sucre on 21 November 1972) and president 1979–1983 — the pivotal figure of CELAM's reorientation; the interpretation of that reorientation is disputed and documented in the tl project.",
       "dates": "1935–2008",
       "country": "Colombia",
       "sources": [
+        "celam-boletin-sucre-1972",
         "scielo-celam",
         "gcatholic"
       ]
     },
     {
       "name": "Antonio Quarracino",
-      "role": "President 1983–1987 — omitted by DHIAL's defective list, which misassigns Castrillón Hoyos (then secretary general) to those years; the gcatholic list is preferred.",
+      "role": "President 1983–1987.",
       "dates": "1923–1998",
       "country": "Argentina",
       "sources": [
-        "gcatholic"
+        "gcatholic",
+        "dhial"
       ]
     },
     {
@@ -414,10 +430,12 @@
     },
     {
       "name": "Lizardo Estrada Herrera OSA",
-      "role": "Auxiliary bishop of Cuzco; secretary general since 2023 — after Juan Carlos Cárdenas Toro (2019–2020) and Jorge Eduardo Lozano (designated November 2020).",
-      "dates": "b. 1972",
+      "role": "Archbishop of Cusco since October 2026 (auxiliary bishop there from 2021, coadjutor from August 2026); secretary general of CELAM since 2023 — after Juan Carlos Cárdenas Toro (2019–2020) and Jorge Eduardo Lozano (designated November 2020).",
+      "dates": "b. 1973",
       "country": "Peru",
       "sources": [
+        "vaticannews-estrada-2026",
+        "adn-estrada-2026",
         "vaticannews-2023",
         "episcopado-lozano"
       ]
@@ -492,15 +510,15 @@
         "title": "General Conference ≠ General Assembly",
         "text": "The five General Conferences (Rio, Medellín, Puebla, Santo Domingo, Aparecida) are convoked and opened by the pope, their documents weighted by papal approval. General Assemblies are CELAM's own periodic governance meetings, numbered separately — the 40th met in 2025.",
         "sources": [
-          "celam-presidencia",
+          "iglesia-pe-40",
           "wikipedia-en"
         ]
       },
       {
         "title": "Coordinative, not magisterial",
-        "text": "Per its statutes CELAM is an organ of 'contact, communion and service' among the conferences — a characterization attributed to the statutes; it teaches through the conferences and papal approval, not as a magisterium of its own.",
+        "text": "Article 1 of the 2022 statutes calls CELAM an 'episcopal body at the service of the communion of the Episcopal Conferences', 'in communion with and under the authority of the Roman Pontiff'. The functions listed in article 3 are communion, cooperation, study, formation and shared guidelines, 'respecting the authority of each Bishop and Conference'. The statutes nowhere speak of a magisterium of CELAM's own.",
         "sources": [
-          "dhial"
+          "celam-estatutos-2022"
         ]
       },
       {
@@ -613,11 +631,10 @@
     },
     {
       "id": "dhial",
-      "title": "CELAM — DHIAL dictionary entry (useful but partly unreliable: its presidents list omits Quarracino)",
+      "title": "CELAM — DHIAL dictionary entry",
       "url": "https://www.dhial.org/diccionario/index.php/CONSEJO_EPISCOPAL_LATINOAMERICANO_(CELAM)",
       "publisher": "DHIAL",
-      "type": "encyclopedia",
-      "publisherNote": "labeled: content partly defective"
+      "type": "encyclopedia"
     },
     {
       "id": "encyclopedia-celam",
@@ -689,6 +706,83 @@
       "publisher": "Episcopado",
       "type": "official",
       "publisherNote": "primary institutional record"
+    },
+    {
+      "id": "celam-estatutos-2022",
+      "title": "Estatutos del Consejo Episcopal Latinoamericano (2022, PDF)",
+      "url": "https://www.celam.org/web/content/9234",
+      "publisher": "CELAM",
+      "type": "official"
+    },
+    {
+      "id": "celam-boletin-21-1959",
+      "title": "Boletín Informativo 21, January–February 1959 (III Assembly, Rome 1958; PDF)",
+      "url": "https://revistas.celam.org/index.php/boletin_informativo/article/download/2024/1909",
+      "publisher": "CELAM",
+      "type": "official"
+    },
+    {
+      "id": "celam-boletin-85-1966",
+      "title": "Boletín Informativo 85, January–March 1966 (the ten departments; PDF)",
+      "url": "https://revistas.celam.org/index.php/boletin_informativo/article/download/2201/1966",
+      "publisher": "CELAM",
+      "type": "official"
+    },
+    {
+      "id": "celam-boletin-sucre-1972",
+      "title": "Boletín CELAM 63–64, November–December 1972 (XIV Assembly, Sucre; PDF)",
+      "url": "https://revistas.celam.org/index.php/boletin/article/download/1971/1868/4159",
+      "publisher": "CELAM",
+      "type": "official"
+    },
+    {
+      "id": "celam-50-anos",
+      "title": "CELAM, 50 años de servicio a la comunión (Documento CELAM 170, 2007; PDF)",
+      "url": "https://repositorio.celam.org/files/original/503/DOCEL170.pdf",
+      "publisher": "CELAM",
+      "type": "official"
+    },
+    {
+      "id": "civilta-aparecida",
+      "title": "Ten Years on from Aparecida: The source of Francis' pontificate",
+      "url": "https://www.laciviltacattolica.com/ten-years-on-from-aparecida-the-source-of-francis-pontificate/",
+      "publisher": "La Civiltà Cattolica",
+      "type": "academic"
+    },
+    {
+      "id": "crux-cabrejos-2019",
+      "title": "Peruvian archbishop elected new president of CELAM (16 May 2019)",
+      "url": "https://cruxnow.com/church-in-the-americas/2019/05/peruvian-archbishop-elected-new-president-of-celam",
+      "publisher": "Crux",
+      "type": "news"
+    },
+    {
+      "id": "vaticannews-asamblea-closing",
+      "title": "Ecclesial Assembly in Mexico closes with new commitment to mission (November 2021)",
+      "url": "https://www.vaticannews.va/en/church/news/2021-11/ecclesial-assembly-closes-in-mexico.html",
+      "publisher": "Vatican News",
+      "type": "news"
+    },
+    {
+      "id": "francis-asamblea-eclesial",
+      "title": "Francis — Message to the participants in the Ecclesial Assembly (15 October 2021)",
+      "url": "https://www.vatican.va/content/francesco/es/messages/pont-messages/2021/documents/20211015-messaggio-ass-caribe.html",
+      "publisher": "Holy See (vatican.va)",
+      "type": "official"
+    },
+    {
+      "id": "vaticannews-estrada-2026",
+      "title": "Pope Leo mourns Archbishop Richard Alarcón of Cusco (October 2026)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-10/cusco-peru-archbishop-richard-alarcon-urrutia-died-illness-pray.html",
+      "publisher": "Vatican News",
+      "type": "news"
+    },
+    {
+      "id": "adn-estrada-2026",
+      "title": "Pope Leo XIV appoints Mons. Lizardo Estrada as coadjutor archbishop of Cusco (August 2026)",
+      "url": "https://adn.celam.org/it/blog/prima-pagina-50/pope-leo-xiv-appoints-mons-lizardo-estrada-as-coadjutor-archbishop-of-cusco-9791",
+      "publisher": "ADN Celam",
+      "type": "news"
     }
   ]
 }

@@ -63,6 +63,7 @@
   ],
   "events": [
     {
+      "id": "i-general-conference",
       "year": 1955,
       "date": "1955-07-25/08-04",
       "dateVerified": true,
@@ -74,6 +75,7 @@
       ]
     },
     {
+      "id": "pius-xii-approves-celam",
       "year": 1955,
       "date": "1955-11-02",
       "dateVerified": false,
@@ -87,6 +89,7 @@
       ]
     },
     {
+      "id": "secretariat-in-bogota-first-assembly",
       "year": 1956,
       "date": "1956",
       "dateVerified": false,
@@ -98,6 +101,7 @@
       ]
     },
     {
+      "id": "cal-created",
       "year": 1958,
       "date": "1958-04-19",
       "dateVerified": true,
@@ -109,6 +113,7 @@
       ]
     },
     {
+      "id": "clar-erected",
       "year": 1959,
       "date": "1959-03-02",
       "dateVerified": true,
@@ -120,6 +125,7 @@
       ]
     },
     {
+      "id": "ten-specialized-departments-agreed",
       "year": 1963,
       "date": "1963-11",
       "dateVerified": true,
@@ -133,6 +139,7 @@
       ]
     },
     {
+      "id": "death-of-manuel-larrain",
       "year": 1966,
       "date": "1966-06-22",
       "dateVerified": true,
@@ -144,6 +151,7 @@
       ]
     },
     {
+      "id": "ii-general-conference-medellin",
       "year": 1968,
       "date": "1968-08-24/09-06",
       "dateVerified": true,
@@ -156,6 +164,7 @@
       ]
     },
     {
+      "id": "sucre-assembly",
       "year": 1972,
       "date": "1972-11-15/22",
       "dateVerified": true,
@@ -168,6 +177,7 @@
       ]
     },
     {
+      "id": "itepal-opens",
       "year": 1974,
       "date": "1974",
       "dateVerified": true,
@@ -179,6 +189,7 @@
       ]
     },
     {
+      "id": "iii-general-conference-puebla",
       "year": 1979,
       "date": "1979-01-27/02-13",
       "dateVerified": true,
@@ -190,6 +201,7 @@
       ]
     },
     {
+      "id": "iv-general-conference-santo-domingo",
       "year": 1992,
       "date": "1992-10-12/28",
       "dateVerified": true,
@@ -201,6 +213,7 @@
       ]
     },
     {
+      "id": "v-general-conference-aparecida",
       "year": 2007,
       "date": "2007-05-13/31",
       "dateVerified": true,
@@ -214,6 +227,7 @@
       ]
     },
     {
+      "id": "itepal-becomes-cebitepal",
       "year": 2014,
       "date": "2014",
       "dateVerified": false,
@@ -225,6 +239,7 @@
       ]
     },
     {
+      "id": "renovation-begins",
       "year": 2019,
       "date": "2019-05",
       "dateVerified": true,
@@ -237,6 +252,7 @@
       ]
     },
     {
+      "id": "new-pastoral-structure-approved",
       "year": 2021,
       "date": "2021-05",
       "dateVerified": true,
@@ -248,6 +264,7 @@
       ]
     },
     {
+      "id": "extraordinary-assembly",
       "year": 2021,
       "date": "2021-07-19/22",
       "dateVerified": true,
@@ -261,6 +278,7 @@
       ]
     },
     {
+      "id": "first-ecclesial-assembly",
       "year": 2021,
       "date": "2021-11-21/28",
       "dateVerified": true,
@@ -274,6 +292,7 @@
       ]
     },
     {
+      "id": "francis-approves-the-new-statutes",
       "year": 2022,
       "date": "2022-10-01",
       "dateVerified": true,
@@ -286,6 +305,7 @@
       ]
     },
     {
+      "id": "spengler-elected-president",
       "year": 2023,
       "date": "2023-05-16/19",
       "dateVerified": true,
@@ -297,6 +317,7 @@
       ]
     },
     {
+      "id": "leo-xiv-receives-the-presidency",
       "year": 2025,
       "date": "2025-05-15",
       "dateVerified": true,
@@ -308,6 +329,7 @@
       ]
     },
     {
+      "id": "40th-assembly-the-70th-anniversary",
       "year": 2025,
       "date": "2025-05-26/30",
       "dateVerified": true,
@@ -319,6 +341,7 @@
       ]
     },
     {
+      "id": "leo-xiv-encourages-the-synodal-path",
       "year": 2025,
       "date": "2025-09-15",
       "dateVerified": true,
@@ -332,6 +355,7 @@
   ],
   "figures": [
     {
+      "id": "manuel-larrain-errazuriz",
       "name": "Manuel Larraín Errázuriz",
       "role": "Bishop of Talca; with Hélder Câmara the founding promoter of CELAM; president until his death in a 1966 car accident — sources differ on whether his term began in 1963, 1964 or 1965.",
       "dates": "1900–1966",
@@ -342,6 +366,7 @@
       ]
     },
     {
+      "id": "helder-camara",
       "name": "Hélder Câmara",
       "role": "Co-instigator of CELAM's creation at Rio 1955 and CNBB secretary; never CELAM president. His pastoral trajectory is documented in the tl project — here, the institutional role only.",
       "dates": "1909–1999",
@@ -351,6 +376,7 @@
       ]
     },
     {
+      "id": "jaime-de-barros-camara",
       "name": "Jaime de Barros Câmara",
       "role": "Cardinal-archbishop of Rio de Janeiro; first president, from 1956 until the III Assembly (Rome, November 1958) elected Miguel Darío Miranda. DHIAL gives the term as 1956–1959.",
       "dates": "1894–1971",
@@ -361,6 +387,7 @@
       ]
     },
     {
+      "id": "avelar-brandao-vilela",
       "name": "Avelar Brandão Vilela",
       "role": "President 1966–1972, elected at Mar del Plata to complete Larraín's term; presided over Medellín alongside Paul VI.",
       "dates": "1912–1986",
@@ -370,6 +397,7 @@
       ]
     },
     {
+      "id": "eduardo-pironio",
       "name": "Eduardo Pironio",
       "role": "Secretary general 1968–1972 (the Medellín secretariat) and president from November 1972 — until 1975 per GCatholic, 1974 per DHIAL — then called to the Roman Curia; beatified in 2023.",
       "dates": "1920–1998",
@@ -381,6 +409,7 @@
       ]
     },
     {
+      "id": "aloisio-lorscheider",
       "name": "Aloísio Lorscheider",
       "role": "President 1975–1979; presided at Puebla.",
       "dates": "1924–2007",
@@ -390,6 +419,7 @@
       ]
     },
     {
+      "id": "alfonso-lopez-trujillo",
       "name": "Alfonso López Trujillo",
       "role": "Secretary general 1972–1979 (elected at Sucre on 21 November 1972) and president 1979–1983 — the pivotal figure of CELAM's reorientation; the interpretation of that reorientation is disputed and documented in the tl project.",
       "dates": "1935–2008",
@@ -401,6 +431,7 @@
       ]
     },
     {
+      "id": "antonio-quarracino",
       "name": "Antonio Quarracino",
       "role": "President 1983–1987.",
       "dates": "1923–1998",
@@ -411,6 +442,7 @@
       ]
     },
     {
+      "id": "presidencies-1987-2023",
       "name": "The presidencies 1987–2023",
       "role": "Darío Castrillón Hoyos 1987–91 · Nicolás de Jesús López Rodríguez 1991–95 · Óscar Rodríguez Maradiaga 1995–99 · Jorge Enrique Jiménez Carvajal 1999–2003 · Francisco Javier Errázuriz 2003–07 · Raymundo Damasceno Assis 2007–11 · Carlos Aguiar Retes 2011–15 · Rubén Salazar Gómez 2015–19 · Miguel Cabrejos Vidarte 2019–23.",
       "dates": "1987–2023",
@@ -420,6 +452,7 @@
       ]
     },
     {
+      "id": "jaime-spengler-ofm",
       "name": "Jaime Spengler OFM",
       "role": "Archbishop of Porto Alegre (cardinal 2024); president 2023–2027, confirmed in office through the 2025 40th Assembly; simultaneously CNBB president.",
       "dates": "b. 1960",
@@ -429,6 +462,7 @@
       ]
     },
     {
+      "id": "lizardo-estrada-herrera-osa",
       "name": "Lizardo Estrada Herrera OSA",
       "role": "Archbishop of Cusco since October 2026 (auxiliary bishop there from 2021, coadjutor from August 2026); secretary general of CELAM since 2023 — after Juan Carlos Cárdenas Toro (2019–2020) and Jorge Eduardo Lozano (designated November 2020).",
       "dates": "b. 1973",
@@ -530,6 +564,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "wikipedia-en",

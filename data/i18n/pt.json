@@ -3,7 +3,7 @@
     "targetLang": "pt",
     "generatedBy": "LLM translation (Claude); English is authoritative (core#9). Attributed characterizations keep their hedges; statute quotations are translated from the original Spanish.",
     "keying": "exact English source string from data/chronology.json",
-    "coverage": "114/114"
+    "coverage": "115/115"
   },
   "strings": {
     "1955 — requested by the I General Conference in Rio de Janeiro (25 July – 4 August, convoked by Pius XII). A letter of 24 September told the bishops that the pope had accepted the request; the founding documents followed on 2 November 1955.": "1955 — solicitado pela I Conferência Geral no Rio de Janeiro (25 de julho – 4 de agosto, convocada por Pio XII). Uma carta de 24 de setembro comunicou aos bispos que o papa havia acolhido o pedido; os documentos fundacionais vieram em 2 de novembro de 1955.",
@@ -120,6 +120,7 @@
     "What it is": "O que é",
     "Work-in-progress dataset compiled from public sources. Dates not yet checked against a primary document (such as the 1955 founding act) are flagged with a ? mark, and where sources disagree (such as early presidency terms) the disagreement is recorded; characterizations of CELAM's authority are attributed to its statutes; interpretation disputes are cross-referenced to the tl project rather than argued here. Corrections against primary sources are welcome.": "Dataset em elaboração, compilado de fontes públicas. As datas ainda não conferidas com um documento primário (como o ato fundacional de 1955) levam uma marca ?, e onde as fontes divergem (como nos primeiros mandatos presidenciais) o desacordo fica registrado; as caracterizações da autoridade do CELAM são atribuídas a seus estatutos; as disputas de interpretação são remetidas ao projeto tl em vez de discutidas aqui. Correções contra fontes primárias são bem-vindas.",
     "b. 1973": "n. 1973",
-    "primary institutional record": "registro institucional primário"
+    "primary institutional record": "registro institucional primário",
+    "b. 1960": "n. 1960"
   }
 }

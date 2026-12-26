@@ -2,6 +2,12 @@
   "generatedBy": "scripts/archive-refs.js",
   "updatedAt": "2026-12-26",
   "snapshots": {
+    "https://adn.celam.org/it/blog/prima-pagina-50/pope-leo-xiv-appoints-mons-lizardo-estrada-as-coadjutor-archbishop-of-cusco-9791": {
+      "refId": "adn-estrada-2026",
+      "archiveUrl": "https://web.archive.org/web/20261226144959/https://adn.celam.org/it/blog/prima-pagina-50/pope-leo-xiv-appoints-mons-lizardo-estrada-as-coadjutor-archbishop-of-cusco-9791",
+      "timestamp": "20261226144959",
+      "checkedAt": "2026-12-26"
+    },
     "https://cebitepal.celam.org/nosotros/": {
       "refId": "cebitepal",
       "archiveUrl": "https://web.archive.org/web/20260422153548/https://cebitepal.celam.org/nosotros/",
@@ -80,11 +86,29 @@
       "timestamp": "20261226142700",
       "checkedAt": "2026-12-26"
     },
+    "https://revistas.celam.org/index.php/boletin_informativo/article/download/2024/1909": {
+      "refId": "celam-boletin-21-1959",
+      "archiveUrl": "https://web.archive.org/web/20261226144848/https://revistas.celam.org/index.php/boletin_informativo/article/download/2024/1909",
+      "timestamp": "20261226144848",
+      "checkedAt": "2026-12-26"
+    },
+    "https://revistas.celam.org/index.php/boletin_informativo/article/download/2201/1966": {
+      "refId": "celam-boletin-85-1966",
+      "archiveUrl": "https://web.archive.org/web/20261226144910/https://revistas.celam.org/index.php/boletin_informativo/article/download/2201/1966",
+      "timestamp": "20261226144910",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.americalatina.va/content/dam/americalatina/Documents/12)%20Aparecida%202007.pdf": {
       "refId": "aparecida-doc",
       "archiveUrl": "https://web.archive.org/web/20260508115158/https://www.americalatina.va/content/dam/americalatina/Documents/12)%20Aparecida%202007.pdf",
       "timestamp": "20260508115158",
       "checkedAt": "2026-07-30"
+    },
+    "https://www.celam.org/web/content/9234": {
+      "refId": "celam-estatutos-2022",
+      "archiveUrl": "https://web.archive.org/web/20261226144826/https://www.celam.org/web/content/9234",
+      "timestamp": "20261226144826",
+      "checkedAt": "2026-12-26"
     },
     "https://www.consolataamerica.org/es/el-papa-francisco-aprueba-los-nuevos-estatutos-del-celam/": {
       "refId": "consolata-estatutos",

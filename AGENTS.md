@@ -1,4 +1,4 @@
-# AGENTS.md (template — adapt per project)
+# AGENTS.md
 
 Operating guide for AI coding agents (and humans) working in this repository.
 Read this and `context.md` before making changes. The shared method lives in
